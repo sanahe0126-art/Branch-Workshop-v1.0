@@ -1,0 +1,30 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+runtime/
+
+# ===== 运行/测试过程中生成的演示仓库（内含嵌套 .git，绝不能提交）=====
+artifacts/simulation/TrackCar/
+artifacts/simulation/member_b/
+artifacts/simulation/member_c/
+artifacts/simulation/remote.git/
+artifacts/simulation/.apphome/
+artifacts/timeline-demo/TrackCar/
+artifacts/timeline-demo/remote.git/
+artifacts/timeline-demo/.apphome/
+artifacts/thesis/
+artifacts/github-live/
+artifacts/manual/
+artifacts/*.txt
+
+# ===== 系统与编辑器 =====
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.tmp
